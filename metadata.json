@@ -1,0 +1,5 @@
+{
+  "name": "LabExplain – AI Medical Test Results Explainer",
+  "description": "An AI-powered web application that helps patients understand their medical lab test results by translating complex reports into clear, simple, and visual explanations without providing medical diagnoses.",
+  "requestFramePermissions": []
+}
